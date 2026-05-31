@@ -1,0 +1,4 @@
+Dataset: doyle
+Best Val RMSE: 8.6244
+Test RMSE: 9.1377
+Test R²: 0.8893

@@ -1,0 +1,59 @@
+====================================================================================================
+Dataset: doyle
+Path: C:\Users\AOC\Desktop\SEMG-MIGNN-main\Data\data1\data1.csv
+Shape: (3955, 5)
+Columns: ['Ligand', 'Additive', 'Base', 'Aryl halide', 'Output']
+
+Target statistics:
+count    3955.000000
+mean       33.085259
+std        27.291205
+min         0.000000
+25%         7.877560
+50%        28.761729
+75%        53.278687
+max        99.999990
+Name: Output, dtype: float64
+
+Unique molecules by component:
+Ligand: 4 unique molecules
+Additive: 22 unique molecules
+Base: 3 unique molecules
+Aryl halide: 15 unique molecules
+
+First 5 rows:
+                                                                                                                            Ligand           Additive                                       Base              Aryl halide     Output
+0  CC(C)C(C=C(C(C)C)C=C1C(C)C)=C1C2=C(P([C@@]3(C[C@@H]4C5)C[C@H](C4)C[C@H]5C3)[C@]6(C7)C[C@@H](C[C@@H]7C8)C[C@@H]8C6)C(OC)=CC=C2OC      CC1=CC(C)=NO1  CN(C)P(N(C)C)(N(C)C)=NP(N(C)C)(N(C)C)=NCC            ClC1=NC=CC=C1  70.410458
+1  CC(C)C(C=C(C(C)C)C=C1C(C)C)=C1C2=C(P([C@@]3(C[C@@H]4C5)C[C@H](C4)C[C@H]5C3)[C@]6(C7)C[C@@H](C[C@@H]7C8)C[C@@H]8C6)C(OC)=CC=C2OC   O=C(OC)C1=CC=NO1  CN(C)P(N(C)C)(N(C)C)=NP(N(C)C)(N(C)C)=NCC            BrC1=NC=CC=C1  11.064457
+2                                                                   CC(C)C(C=C(C(C)C)C=C1C(C)C)=C1C2=C(P(C3CCCCC3)C4CCCCC4)C=CC=C2   O=C(OC)C1=CC=NO1  CN(C)P(N(C)C)(N(C)C)=NP(N(C)C)(N(C)C)=NCC         IC1=CC=C(CC)C=C1  10.223550
+3                                                             CC(C)C(C=C(C(C)C)C=C1C(C)C)=C1C2=C(P(C(C)(C)C)C(C)(C)C)C(OC)=CC=C2OC  CCOC(C1=CON=C1)=O                           CN1CCCN2C1=NCCC2  ClC1=CC=C(C(F)(F)F)C=C1  20.083383
+4  CC(C)C(C=C(C(C)C)C=C1C(C)C)=C1C2=C(P([C@@]3(C[C@@H]4C5)C[C@H](C4)C[C@H]5C3)[C@]6(C7)C[C@@H](C[C@@H]7C8)C[C@@H]8C6)C(OC)=CC=C2OC      CC1=CC(C)=NO1                           CN1CCCN2C1=NCCC2        ClC1=CC=C(OC)C=C1   0.492663
+====================================================================================================
+Dataset: denmark
+Path: C:\Users\AOC\Desktop\SEMG-MIGNN-main\Data\data2\data2.csv
+Shape: (1075, 4)
+Columns: ['Catalyst', 'Imine', 'Thiol', 'Output']
+
+Target statistics:
+count    1075.000000
+mean        0.987658
+std         0.700524
+min        -0.419378
+25%         0.473820
+50%         1.050757
+75%         1.370104
+max         3.134625
+Name: Output, dtype: float64
+
+Unique molecules by component:
+Catalyst: 43 unique molecules
+Imine: 5 unique molecules
+Thiol: 5 unique molecules
+
+First 5 rows:
+                                                                                                         Catalyst                                       Imine Thiol    Output
+0                                  O=P1(O)OC2=C(C3=CC=CC=C3)C=C4C(C=CC=C4)=C2C5=C(O1)C(C6=CC=CC=C6)=CC7=C5C=CC=C7  O=C(C1=CC=CC=C1)/N=C/C2=CC=C(C(F)(F)F)C=C2   CCS  0.501759
+1            O=P1(O)OC2=C(C3=C(F)C=C(OC)C=C3F)C=C4C(C=CC=C4)=[C@]2[C@]5=C(O1)C(C6=C(F)C=C(OC)C=C6F)=CC7=C5C=CC=C7  O=C(C1=CC=CC=C1)/N=C/C2=CC=C(C(F)(F)F)C=C2   CCS  1.074991
+2            O=P1(O)OC2=C(C3=C(C)C=C(C)C=C3C)C=C4C(C=CC=C4)=C2C5=C(O1)[C@@]([C@@]6=C(C)C=C(C)C=C6C)=CC7=C5C=CC=C7  O=C(C1=CC=CC=C1)/N=C/C2=CC=C(C(F)(F)F)C=C2   CCS  1.179891
+3      O=P1(O)OC2=C(C3=CC(C)=C(OC(C)C)C(C)=C3)C=C4C(C=CC=C4)=C2C5=C(O1)C(C6=CC(C)=C(OC(C)C)C(C)=C6)=CC7=C5C=CC=C7  O=C(C1=CC=CC=C1)/N=C/C2=CC=C(C(F)(F)F)C=C2   CCS  0.446374
+4  O=P1(O)OC2=C(C3=CC=C(S(F)(F)(F)(F)F)C=C3)C=C4C(C=CC=C4)=C2C5=C(O1)C(C6=CC=C(S(F)(F)(F)(F)F)C=C6)=CC7=C5C=CC=C7  O=C(C1=CC=CC=C1)/N=C/C2=CC=C(C(F)(F)F)C=C2   CCS  0.530235

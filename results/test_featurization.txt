@@ -1,0 +1,19 @@
+Node feature dim: 44
+============================================================
+SMILES: CCO
+Number of nodes: 3
+Number of edges: 4
+Node feature shape: torch.Size([3, 44])
+Edge feature shape: torch.Size([4, 11])
+============================================================
+SMILES: ClC1=NC=CC=C1
+Number of nodes: 7
+Number of edges: 14
+Node feature shape: torch.Size([7, 44])
+Edge feature shape: torch.Size([14, 11])
+============================================================
+SMILES: CCS
+Number of nodes: 3
+Number of edges: 4
+Node feature shape: torch.Size([3, 44])
+Edge feature shape: torch.Size([4, 11])
